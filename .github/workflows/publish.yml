@@ -1,11 +1,7 @@
 name: Publish approved blog content
-# One-time trigger for reviewed homepage styling correction.
+# Deliberate first publication; a commit or push alone does not deploy the site.
 "on":
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/publish.yml"
 
 permissions:
   contents: read

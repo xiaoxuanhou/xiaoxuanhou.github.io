@@ -1,0 +1,54 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - foundations.qmd
+    - learning-to-decide.qmd
+    - what-doesnt-work.qmd
+    - intelligence-at-scale.qmd
+    - about.qmd
+    - "posts/**/*.qmd"
+
+website:
+  title: "Intelligence in the Physical World"
+  description: "Research notes on learning, decision-making, and adaptation in physical systems."
+  site-url: "https://xiaoxuanhou.github.io"
+  search: true
+  navbar:
+    background: light
+    foreground: "#20352f"
+    left:
+      - text: Foundations
+        href: foundations.qmd
+      - text: Learning to Decide
+        href: learning-to-decide.qmd
+      - text: "What Doesn't Work"
+        href: what-doesnt-work.qmd
+      - text: Intelligence at Scale
+        href: intelligence-at-scale.qmd
+    right:
+      - text: About
+        href: about.qmd
+  page-footer:
+    left: "Xiaoxuan Hou"
+    right: "Intelligence in the Physical World"
+    border: true
+  open-graph: true
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    code-copy: true
+    code-overflow: wrap
+    html-math-method: mathjax
+    fig-align: center
+    mainfont: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+    linkcolor: "#1b695a"
+    fontsize: "17px"
+
+execute:
+  freeze: auto

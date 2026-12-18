@@ -1,0 +1,14 @@
+# Never put unfinished writing or unpublished research in the public repository.
+drafts/
+private-notes/
+*.private.*
+# Generated Quarto files and local credentials/settings
+.quarto/
+_site/
+_freeze/
+**/.ipynb_checkpoints/
+.env
+.env.*
+.Rproj.user/
+.DS_Store
+__pycache__/

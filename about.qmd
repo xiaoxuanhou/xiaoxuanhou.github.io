@@ -1,0 +1,18 @@
+---
+title: "About"
+toc: false
+---
+
+::: {.section-intro}
+
+I am Xiaoxuan Hou. This is a personal research blog on learning, decision-making, and adaptation in physical systems.
+
+:::
+
+My research interests span operations research, reinforcement learning, and the modeling of complex systems. I use this blog to study ideas in depth, connect research across fields, and work through questions that arise when learning and optimization meet practical constraints.
+
+A recurring theme is the gap between a method's performance in a controlled setting and the value of the decisions it produces in a changing environment. I am interested in both the cases where additional intelligence helps and the cases where a simpler method is preferable.
+
+The posts here are personal research notes. They distinguish results reported in the literature, independently reproducible experiments, and hypotheses that remain to be tested. The views expressed are my own.
+
+[Return to the homepage](index.qmd)

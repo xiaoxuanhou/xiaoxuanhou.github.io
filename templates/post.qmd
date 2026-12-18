@@ -1,0 +1,25 @@
+---
+title: "Replace with your article title"
+description: "One precise sentence about the question and why it matters."
+author: "Xiaoxuan Hou"
+date: "YYYY-MM-DD"
+categories: ["Foundations"]
+draft: true
+---
+
+<!-- Write in Research Blog Voice. Begin with a specific problem or tension.
+     Identify the operational baseline, why it is useful, and its limitation.
+     Narrow to a research question. Define the setting and compare methods
+     fairly. Derive the mechanism; distinguish evidence from hypotheses.
+     Use a diagram or working example only when useful. Cite primary sources.
+     State the conditions and boundaries of the conclusion.
+
+     For What Doesn't Work, record the hypothesis, fair benchmark, observed
+     outcome, possible explanations, discriminating tests, and scope. Never
+     present an unrun experiment as evidence.
+
+     For Intelligence at Scale, address the unit of learning, transfer vs
+     local adaptation, serving vs deployment, and operational costs.
+
+     Do not include employer-specific data, unpublished papers, proprietary
+     architecture, private findings, or unapproved material. -->

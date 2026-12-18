@@ -1,0 +1,86 @@
+---
+title: "Intelligence in the Physical World"
+title-block-style: none
+page-layout: full
+toc: false
+listing:
+  id: latest-posts
+  contents: posts
+  sort: "date desc"
+  type: default
+  fields: [date, title, description, categories]
+  max-items: 8
+  filter-ui: false
+  sort-ui: false
+---
+
+::: {.home-shell}
+
+::: {.intro}
+
+# Intelligence in the Physical World {.hero-heading}
+
+[Learning, planning, and adaptation in real-world systems.]{.hero-subtitle}
+
+::: {.intro-body}
+
+How can intelligent systems learn from experience, make reliable decisions, and adapt to changing environments at scale?
+
+I explore the intersection of reinforcement learning, operations research, world models, and physical AI. The questions that interest me are not only how an algorithm works, but when it improves a decision, which assumptions limit it, and what changes when it has to operate in the real world.
+
+:::
+
+[About this blog](about.qmd){.text-link}
+
+:::
+
+## Explore by topic {.section-heading}
+
+::: {.topic-grid}
+
+::: {.topic-card}
+### [Foundations](foundations.qmd)
+Learning mechanisms, reinforcement learning, and models of the world.
+:::
+
+::: {.topic-card}
+### [Learning to Decide](learning-to-decide.qmd)
+Decision-making under uncertainty, optimization, and the value of information.
+:::
+
+::: {.topic-card}
+### [What Doesn't Work](what-doesnt-work.qmd)
+Negative results, limitations, and the mechanisms behind unsuccessful approaches.
+:::
+
+::: {.topic-card}
+### [Intelligence at Scale](intelligence-at-scale.qmd)
+Continual adaptation, knowledge sharing, and the cost of deploying intelligent systems.
+:::
+
+:::
+
+## Latest writing {.section-heading}
+
+::: {#latest-posts}
+:::
+
+::: {.empty-state data-listing-id="latest-posts"}
+No articles have been published yet.
+:::
+
+:::
+
+<script>
+(function () {
+  function updateEmptyState() {
+    document.querySelectorAll('.empty-state[data-listing-id]').forEach(function (el) {
+      var listing = document.getElementById('listing-' + el.dataset.listingId) ||
+                    document.getElementById(el.dataset.listingId);
+      if (listing && listing.querySelector('.quarto-post, .quarto-grid-item, .listing-title')) el.hidden = true;
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', updateEmptyState);
+  else updateEmptyState();
+})();
+</script>

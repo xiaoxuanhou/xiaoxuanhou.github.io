@@ -1,0 +1,40 @@
+---
+title: "What Doesn't Work"
+page-layout: article
+toc: false
+listing:
+  id: section-posts
+  contents: posts/what-doesnt-work
+  sort: "date desc"
+  type: default
+  fields: [date, title, description]
+  filter-ui: false
+  sort-ui: false
+---
+
+::: {.section-intro}
+### What can we learn from a method that falls short?
+
+A space for carefully bounded negative results, broken assumptions, and counterexamples. Separate the observation from its possible explanations, then ask what experiment would distinguish them.
+:::
+
+## Articles
+
+::: {#section-posts}
+:::
+
+::: {.empty-state data-listing-id="section-posts"}
+No articles have been published in this category yet.
+:::
+
+<script>
+(function () {
+  function updateEmptyState() {
+    var listing = document.getElementById('listing-section-posts') || document.getElementById('section-posts');
+    var message = document.querySelector('.empty-state');
+    if (listing && message && listing.querySelector('.quarto-post, .quarto-grid-item, .listing-title')) message.hidden = true;
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', updateEmptyState);
+  else updateEmptyState();
+})();
+</script>

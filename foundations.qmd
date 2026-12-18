@@ -1,0 +1,40 @@
+---
+title: "Foundations"
+page-layout: article
+toc: false
+listing:
+  id: section-posts
+  contents: posts/foundations
+  sort: "date desc"
+  type: default
+  fields: [date, title, description]
+  filter-ui: false
+  sort-ui: false
+---
+
+::: {.section-intro}
+### How do intelligent systems learn from experience?
+
+Notes on the fundamental mechanisms behind learning: value estimation, credit assignment, representation, and models of the environment. The goal is to understand why a method works before asking where to use it.
+:::
+
+## Articles
+
+::: {#section-posts}
+:::
+
+::: {.empty-state data-listing-id="section-posts"}
+No articles have been published in this category yet.
+:::
+
+<script>
+(function () {
+  function updateEmptyState() {
+    var listing = document.getElementById('listing-section-posts') || document.getElementById('section-posts');
+    var message = document.querySelector('.empty-state');
+    if (listing && message && listing.querySelector('.quarto-post, .quarto-grid-item, .listing-title')) message.hidden = true;
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', updateEmptyState);
+  else updateEmptyState();
+})();
+</script>

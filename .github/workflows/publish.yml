@@ -1,0 +1,44 @@
+name: Publish approved blog content
+# Deliberate first publication; a commit or push alone does not deploy the site.
+"on":
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out approved source
+        uses: actions/checkout@v4
+      - name: Validate publication boundaries
+        run: python3 scripts/check_publish.py
+      - name: Install Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+      - name: Render approved pages
+        run: quarto render
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload rendered site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

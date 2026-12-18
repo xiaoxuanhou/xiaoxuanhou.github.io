@@ -1,0 +1,40 @@
+---
+title: "Learning to Decide"
+page-layout: article
+toc: false
+listing:
+  id: section-posts
+  contents: posts/learning-to-decide
+  sort: "date desc"
+  type: default
+  fields: [date, title, description]
+  filter-ui: false
+  sort-ui: false
+---
+
+::: {.section-intro}
+### When does learning lead to a better decision?
+
+Research notes on sequential decisions, optimization, and planning under uncertainty. I am particularly interested in comparing learned methods with strong operational baselines, and in understanding when additional modeling or computation is justified.
+:::
+
+## Articles
+
+::: {#section-posts}
+:::
+
+::: {.empty-state data-listing-id="section-posts"}
+No articles have been published in this category yet.
+:::
+
+<script>
+(function () {
+  function updateEmptyState() {
+    var listing = document.getElementById('listing-section-posts') || document.getElementById('section-posts');
+    var message = document.querySelector('.empty-state');
+    if (listing && message && listing.querySelector('.quarto-post, .quarto-grid-item, .listing-title')) message.hidden = true;
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', updateEmptyState);
+  else updateEmptyState();
+})();
+</script>
